@@ -5,3 +5,6 @@ Welcome to roadmap.sh wiki! This wiki is dedicated to providing information on t
 
 ## Introduction
 The [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) repository is a well-structured guide to help -actual or aspiring- developers navigate the complex software tech stack landscape and keep up with the current technologies necessary for improvement. 
+
+## License
+The project is subject to a custom license which can be found (here)[https://github.com/kamranahmedse/developer-roadmap/blob/master/license]
