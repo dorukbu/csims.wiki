@@ -13,7 +13,8 @@ E.g:
 ![Use Case Diagram](https://github.com/DorukBu/swe573/assets/54140709/2d9be62f-02b7-4b57-8dcd-8bff1891ae95)
 
 # Class Diagram
-The following class diagram provides more insight to the project components approaching the black-box design from another point of view
+The following class diagram provides more insight to the project components approaching the black-box design from another point of view.
+
 ![Class Diagram](https://github.com/DorukBu/swe573/assets/54140709/b201b3ce-62d6-47f4-a6ac-8bd9e1be06b2)
 
 
