@@ -10,7 +10,8 @@ These requirements are gathered from requirement elicitation interview and refin
 3. Community moderators/ moderator: Builders of community, community creators and other moderators can add a user as a moderator. Can create new post-templates, ban users.
 4. Creator/ owner: The account who creates the community has the ownership. The ownership can be transferred. Owner is also a moderator. There can be multiple owners of a community. An owner cannot close community, only archive (read-only community) it.
 
-**FR-3** There should be a basic search and an advanced search where users can filter: communities, post types (post template types), post creator, and filter for specific data fields belonging to a post type
+**FR-3** There should be a basic search and an advanced search where users can filter: communities, post types (post template types), post creator, and filter for specific data fields belonging to a post type.
+
 **FR-4** The main page of the application will display the following:
 1. For non users: Popular posts (recent, upward trending posts) in an order
 2. For registered users: Popular posts from subscribed communities, non-member communities with similar interest (similarity can be inferred by analyzing other users subscribed communities)
@@ -45,8 +46,3 @@ These requirements are gathered from requirement elicitation interview and refin
 **FR-17** There will not be a direct messaging option for the system
 
 **FR-18** Users should be able to follow other users and see their activities
-
-**FR-19** It is required to be a member of a particular community in order to be able to post can be optional for each community
-
-**FR-20** There will be an advanced filtering option to filter each post by giving filter parameters of template name, date, keywords, values in data fields.
-
