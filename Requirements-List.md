@@ -2,6 +2,7 @@ These requirements are gathered from requirement elicitation interview and refin
 
 ## Functional Requirements
 FR- Users will authenticate with their username and passwords which they set during registration
+
 FR- Account username will not visible within communities (unless explicitly set) to preserve anonymity. Each user will be given a random user id (specific to that community) when joining to any community. The generated ID will be a non-changing signature for that particular  joining to that particular community. A user account will get the same user ID when joining to a specific community even if user leaves and rejoins the community. The user also has the option to use the accounts own username. 2 options for choosing a nickname (ID) inside a community when joining a community: 
 
 1. Use your accounts username (non-anonymous)
