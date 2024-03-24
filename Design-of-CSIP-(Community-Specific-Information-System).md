@@ -10,4 +10,10 @@ E.g:
   - When a moderator leaves a community they moderate, they leave it as a user and a moderator, which may result in cancellation of moderator related actions, that are in a processing status.
   - When an owner leaves a community they are owner in (which cannot be allowed if there is no other owner(s) in the community, unless the community is archived), which may result in cancellation of owner related actions, that are in a processing status.
 
-![Use Case Diagram](https://github.com/DorukBu/swe573/assets/54140709/81869815-4968-4611-a986-a2bf04923d96)
+![Use Case Diagram](https://github.com/DorukBu/swe573/assets/54140709/2d9be62f-02b7-4b57-8dcd-8bff1891ae95)
+
+# Class Diagram
+The following class diagram provides more insight to the project components approaching the black-box design from another point of view
+![Class Diagram](https://github.com/DorukBu/swe573/assets/54140709/b201b3ce-62d6-47f4-a6ac-8bd9e1be06b2)
+
+
