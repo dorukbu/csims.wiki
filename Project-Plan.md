@@ -1,5 +1,5 @@
 # Plan for Component Delivery:
-### The following items depict the development goals in steps. The timeline for the completion of steps is given under <h1 id="my-heading"> <a href="#Project-Milestones">Project-Milestones</a> </h1> topic
+### The following items depict the development goals in steps. The timeline for the completion of steps is given under [#Project-Milestones](Project-Milestones) topic
 **1.** Homepage w/ Login & Signup Functionality (Including DB integration)
    - Profile Management Module Part 1(except: Create Ownership Transfer Invitation, Create Community Moderator Invitation, Notify User)
    - Content Curation Module Part 1 (except: Recommend actions)
