@@ -3,17 +3,12 @@ These requirements are gathered from requirement elicitation interview and refin
 ## Functional Requirements
 FR- Users will authenticate with their username and passwords which they set during registration
 
-FR- Account username will not visible within communities (unless explicitly set) to preserve anonymity. Each user will be given a random user id (specific to that community) when joining to any community. The generated ID will be a non-changing signature for that particular  joining to that particular community. A user account will get the same user ID when joining to a specific community even if user leaves and rejoins the community. The user also has the option to use the accounts own username. 2 options for choosing a nickname (ID) inside a community when joining a community: 
-
-1. Use your accounts username (non-anonymous)
-2. Use a signature ID/ username generated for your account and that particular community
-
 FR- There are 4 types of users -looking from a community perspective-:
 
-1. non-members/ wanderers: these type of users will not have access to private communities
-2. members: will have access to community -if private-, can create posts, can comment on posts
-3. Community moderators/ moderator: Builders of community, community creators and other moderators can add a user as a moderator. Can create new post-templates, ban users
-4. Creator/ owner: The account who creates the community has the ownership. The ownership can be transferred. Owner is also a moderator. There can be multiple owners of a community
+1. non-members/ wanderers: these type of users will not have access to private communities. They will be shown popular content when visiting main landing page and community pages ().
+2. members: will have access to community -if the community is private, they should be invited and joined the community through invitation-, can create posts, can comment on posts
+3. Community moderators/ moderator: Builders of community, community creators and other moderators can add a user as a moderator. Can create new post-templates, ban users.
+4. Creator/ owner: The account who creates the community has the ownership. The ownership can be transferred. Owner is also a moderator. There can be multiple owners of a community. An owner cannot close community, only archive (read-only community) it.
 
 FR- There should be a basic search and an advanced search where users can filter: communities, post types (post template types), post creator, and filter for specific data fields belonging to a post type
 FR- The main page of the application will display the following:
